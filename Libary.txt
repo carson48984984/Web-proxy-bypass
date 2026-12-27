@@ -1,0 +1,6 @@
+web-proxy-app/
+├── index.html          # Frontend UI (Hosted on GitHub Pages)
+├── style.css           # Styling (Hosted on GitHub Pages)
+├── app.js              # Frontend logic (Hosted on GitHub Pages)
+├── worker.js           # Backend proxy script (Deployed to Cloudflare Workers)
+└── README.md           # Setup & deployment documentation
